@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rubiko\\source\\repos\\FootClub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CB43E4-887A-46F7-9545-F03D406458BE}|FootClub\\FootClub.csproj|c:\\users\\rubiko\\source\\repos\\footclub\\footclub\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CB43E4-887A-46F7-9545-F03D406458BE}|FootClub\\FootClub.csproj|solutionrelative:footclub\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CB43E4-887A-46F7-9545-F03D406458BE}|FootClub\\FootClub.csproj|c:\\users\\rubiko\\source\\repos\\footclub\\footclub\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F6CB43E4-887A-46F7-9545-F03D406458BE}|FootClub\\FootClub.csproj|solutionrelative:footclub\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 150,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\FootClub\\FootClub\\Form3.cs",
+              "RelativeDocumentMoniker": "FootClub\\Form3.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\FootClub\\FootClub\\Form3.cs",
+              "RelativeToolTip": "FootClub\\Form3.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAtwC4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T20:40:59.722Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 150,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\FootClub\\FootClub\\Form3.cs",
+              "RelativeDocumentMoniker": "FootClub\\Form3.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\FootClub\\FootClub\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FootClub\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T20:39:12.853Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\Rubiko\source\repos\FootClub\FootClub\bin\Debug\football_club.mdf
+C:\Users\Rubiko\source\repos\FootClub\FootClub\bin\Debug\football_club_log.ldf
+C:\Users\Rubiko\source\repos\FootClub\FootClub\bin\Debug\FootClub.exe.config
+C:\Users\Rubiko\source\repos\FootClub\FootClub\bin\Debug\FootClub.exe
+C:\Users\Rubiko\source\repos\FootClub\FootClub\bin\Debug\FootClub.pdb
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.csproj.AssemblyReference.cache
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.Form1.resources
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.Form2.resources
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.Form3.resources
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.Properties.Resources.resources
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.csproj.GenerateResource.cache
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.exe
+C:\Users\Rubiko\source\repos\FootClub\FootClub\obj\Debug\FootClub.pdb
